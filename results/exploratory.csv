@@ -1,0 +1,10 @@
+analysis,exposure,outcome,n,rho_p,ci95_low,ci95_high,fallback,category,count,share,total
+rho_p_D_M_flags,D,M_flags,1260,0.06926168332637801,0.01568606002603791,0.12332517196297349,False,,,,
+rho_p_D_A_all,D,A_all,1260,0.1695618192210039,0.11483719954568013,0.224795707650199,False,,,,
+rho_p_D_N_all,D,N_all,1260,0.10716274050973901,0.05446953309122746,0.16008609298061394,False,,,,
+sensitive_api_callsites_by_attribution,,,,,,,,first_party,835,0.034411704100556356,24265
+sensitive_api_callsites_by_attribution,,,,,,,,framework,358,0.014753760560478054,24265
+sensitive_api_callsites_by_attribution,,,,,,,,obfuscated,1855,0.07644755821141562,24265
+sensitive_api_callsites_by_attribution,,,,,,,,sdk,6661,0.2745106119925819,24265
+sensitive_api_callsites_by_attribution,,,,,,,,toolchain,10126,0.41730888110447145,24265
+sensitive_api_callsites_by_attribution,,,,,,,,unattributed_third_party,4430,0.1825674840304966,24265

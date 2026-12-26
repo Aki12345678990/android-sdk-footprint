@@ -1,0 +1,101 @@
+host,n_apps,decision,category,reason
+plus.google.com,1041,keep,endpoint_or_other,Not in any audit category
+pagead2.googlesyndication.com,942,keep,endpoint_or_other,Not in any audit category
+www.google.com,916,keep,endpoint_or_other,Not in any audit category
+goo.gl,884,keep,uncertain,General-purpose URL shortener; destination cannot be determined from the host
+www.googleapis.com,803,keep,endpoint_or_other,Not in any audit category
+firebase.google.com,753,deny,documentation,Firebase documentation and support pages linked from SDK error messages; programmatic Firebase APIs are served from other hosts
+play.google.com,687,keep,endpoint_or_other,Not in any audit category
+app-measurement.com,617,keep,endpoint_or_other,Not in any audit category
+google.com,608,keep,endpoint_or_other,Not in any audit category
+www.googleadservices.com,590,keep,endpoint_or_other,Not in any audit category
+googleads.g.doubleclick.net,543,keep,endpoint_or_other,Not in any audit category
+csi.gstatic.com,538,keep,endpoint_or_other,Not in any audit category
+imasdk.googleapis.com,533,keep,endpoint_or_other,Not in any audit category
+github.com,530,keep,uncertain,"Code-hosting pages are usually reference links, but release and file downloads from this host are plausible endpoints"
+support.google.com,530,deny,documentation,Google help-centre articles
+googlemobileadssdk.page.link,503,deny,documentation,Short-link domain used by the Google Mobile Ads SDK to point developers to documentation
+exoplayer.dev,484,deny,documentation,ExoPlayer developer documentation site
+developers.google.com,477,deny,documentation,Google developer documentation
+admob-gmats.uc.r.appspot.com,459,keep,endpoint_or_other,Not in any audit category
+www.facebook.com,422,keep,endpoint_or_other,Not in any audit category
+adservice.google.com,412,keep,endpoint_or_other,Not in any audit category
+fundingchoicesmessages.google.com,370,keep,endpoint_or_other,Not in any audit category
+aomedia.org,349,deny,namespace,"Scheme identifier used in media manifests (schemeIdUri), an identifier rather than an endpoint"
+developer.apple.com,349,deny,documentation,Apple developer documentation
+issuetracker.google.com,337,deny,documentation,Public issue tracker pages for developers (interpreted as documentation pages)
+accounts.google.com,321,keep,endpoint_or_other,Not in any audit category
+firebase-settings.crashlytics.com,294,keep,endpoint_or_other,Not in any audit category
+dashif.org,243,deny,namespace,DASH Industry Forum scheme identifiers used in media manifests (schemeIdUri)
+facebook.com,212,keep,endpoint_or_other,Not in any audit category
+developers.facebook.com,209,deny,documentation,Meta developer documentation
+www.android.com,162,keep,uncertain,Product website; not in any audit category
+www.youtube.com,154,keep,endpoint_or_other,Not in any audit category
+firebaseremoteconfig.googleapis.com,151,keep,endpoint_or_other,Not in any audit category
+api.onesignal.com,145,keep,endpoint_or_other,Not in any audit category
+twitter.com,142,keep,endpoint_or_other,Not in any audit category
+a.applovin.com,139,keep,endpoint_or_other,Not in any audit category
+a.applvn.com,139,keep,endpoint_or_other,Not in any audit category
+d.applovin.com,139,keep,endpoint_or_other,Not in any audit category
+d.applvn.com,139,keep,endpoint_or_other,Not in any audit category
+ms.applovin.com,139,keep,endpoint_or_other,Not in any audit category
+ms.applvn.com,139,keep,endpoint_or_other,Not in any audit category
+rt.applovin.com,139,keep,endpoint_or_other,Not in any audit category
+rt.applvn.com,139,keep,endpoint_or_other,Not in any audit category
+schemas.applovin.com,139,deny,namespace,XML namespace identifier
+vid.applovin.com,139,keep,endpoint_or_other,Not in any audit category
+assets.applovin.com,138,keep,endpoint_or_other,Not in any audit category
+applovin.com,137,keep,endpoint_or_other,Not in any audit category
+monetization-support.applovin.com,137,deny,documentation,AppLovin support documentation
+www.applovin.com,124,keep,endpoint_or_other,Not in any audit category
+console.firebase.google.com,121,keep,uncertain,Human-facing web console; not in any audit category
+bit.ly,109,keep,uncertain,General-purpose URL shortener; destination cannot be determined from the host
+reports.crashlytics.com,97,keep,endpoint_or_other,Not in any audit category
+ssl.google-analytics.com,97,keep,endpoint_or_other,Not in any audit category
+update.crashlytics.com,97,keep,endpoint_or_other,Not in any audit category
+www.google-analytics.com,97,keep,endpoint_or_other,Not in any audit category
+www.amazon.com,92,keep,endpoint_or_other,Not in any audit category
+www.slf4j.org,88,deny,documentation,SLF4J documentation pages linked from logging messages
+maps.googleapis.com,78,keep,endpoint_or_other,Not in any audit category
+firebaseremoteconfigrealtime.googleapis.com,75,keep,endpoint_or_other,Not in any audit category
+outcome-ssp.supersonicads.com,75,keep,endpoint_or_other,Not in any audit category
+ssl.gstatic.com,75,keep,endpoint_or_other,Not in any audit category
+fb.gg,74,keep,uncertain,Short-link domain; destination cannot be determined from the host
+maps.google.com,74,keep,endpoint_or_other,Not in any audit category
+outcome-arm-ext-med-ext.sonic-us.supersonicads.com,74,keep,endpoint_or_other,Not in any audit category
+outcome-crash-report.supersonicads.com,74,keep,endpoint_or_other,Not in any audit category
+api.whatsapp.com,69,keep,endpoint_or_other,Not in any audit category
+goo.gle,68,keep,uncertain,General-purpose URL shortener; destination cannot be determined from the host
+www.googletagmanager.com,68,keep,endpoint_or_other,Not in any audit category
+g.co,66,keep,uncertain,General-purpose URL shortener; destination cannot be determined from the host
+info.startappservice.com,64,keep,uncertain,Purpose cannot be determined from the host
+dash.applovin.com,62,keep,endpoint_or_other,Not in any audit category
+www.recaptcha.net,62,keep,endpoint_or_other,Not in any audit category
+www.startapp.com,62,keep,endpoint_or_other,Not in any audit category
+d2to8y50b3n6dq.cloudfront.net,61,keep,endpoint_or_other,Not in any audit category
+geoip.api.p3insight.de,61,keep,endpoint_or_other,Not in any audit category
+support.start.io,60,deny,documentation,Start.io support documentation
+docs.google.com,59,keep,uncertain,"Document pages, but Google Forms submissions on this host are a plausible data endpoint"
+firebasestorage.googleapis.com,58,keep,endpoint_or_other,Not in any audit category
+www.firebase.com,58,keep,uncertain,Legacy domain; purpose of references cannot be determined from the host
+daneden.me,57,keep,uncertain,Personal website; purpose of references cannot be determined from the host
+lh6.ggpht.com,57,keep,endpoint_or_other,Not in any audit category
+awsdus.api.p3insight.de,54,keep,endpoint_or_other,Not in any audit category
+geoip.api.c0nnectthed0ts.com,54,keep,endpoint_or_other,Not in any audit category
+ul.api.c0nnectthed0ts.com,54,keep,endpoint_or_other,Not in any audit category
+docs.swmansion.com,51,deny,documentation,Software Mansion library documentation
+cloud.google.com,48,deny,documentation,Google Cloud documentation; programmatic Google Cloud APIs are served from googleapis.com
+stripe.com,46,keep,endpoint_or_other,Not in any audit category
+api.stripe.com,45,keep,endpoint_or_other,Not in any audit category
+stackoverflow.com,44,deny,documentation,Developer question-and-answer pages (interpreted as documentation pages)
+q.stripe.com,43,keep,endpoint_or_other,Not in any audit category
+www.samsungapps.com,43,keep,endpoint_or_other,Not in any audit category
+api.taboola.com,42,keep,endpoint_or_other,Not in any audit category
+data.flurry.com,42,keep,endpoint_or_other,Not in any audit category
+m.stripe.com,42,keep,endpoint_or_other,Not in any audit category
+scar.unityads.unity3d.com,42,keep,endpoint_or_other,Not in any audit category
+config.safedk.com,40,keep,endpoint_or_other,Not in any audit category
+edge.safedk.com,40,keep,endpoint_or_other,Not in any audit category
+config.unityads.unity3d.com,39,keep,endpoint_or_other,Not in any audit category
+gist.github.com,39,keep,uncertain,"Usually reference links, but gists are plausibly fetched as remote configuration"
+config.unityads.unitychina.cn,38,keep,endpoint_or_other,Not in any audit category

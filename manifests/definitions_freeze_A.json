@@ -1,0 +1,14 @@
+{
+  "freeze_timestamp_iso": "2026-10-30T13:44:12.057072+00:00",
+  "file_sha256": {
+    "E:\\AndroZoo\\analyzer\\definitions\\indicator_definition_A_v1.md": "89fa781bb914dd148944861f23302eb71f6113acf8788a0127d41586088b6deb",
+    "E:\\AndroZoo\\analyzer\\definitions\\sensitive_api_map_v1.csv": "2719a3b9d377abccbc0e3d2d8fd09683d8120e112fcf5e84460b348b7a920e7b",
+    "E:\\AndroZoo\\analyzer\\definitions\\axplorer25_only_v1.csv": "7c5683192ed10cbc9a1c42c343174a66794a2f94c7f62a8f31a56a0a020d940f"
+  },
+  "decision_log_sha256": "1f850c312e4587e0b3c9647093d6bfb75549cd530217c799082284e5c48b3e03",
+  "decision_ids": [
+    "D-025",
+    "D-026"
+  ],
+  "statement": "Definition of A and the composite scoring rules frozen before A or any composite was computed and before any association between SDK footprint and any outcome indicator was computed."
+}

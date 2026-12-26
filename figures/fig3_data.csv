@@ -1,0 +1,6 @@
+hypothesis,label,rho,rho_p,source_file,source_column
+H01,H01  $R_{-D}$,0.44089032215064533,0.2664512706098681,E:\AndroZoo\analyzer\results_v2\stats\hypotheses.csv,"rho,rho_p"
+H02,H02  P,-0.07470172801569004,-0.24009668959973302,E:\AndroZoo\analyzer\results_v2\stats\hypotheses.csv,"rho,rho_p"
+H03,H03  A,0.45727017619733124,0.3424911975312031,E:\AndroZoo\analyzer\results_v2\stats\hypotheses.csv,"rho,rho_p"
+H04,H04  N,0.5504356955149282,0.43668042315695155,E:\AndroZoo\analyzer\results_v2\stats\hypotheses.csv,"rho,rho_p"
+H06,"H06  $M_{exp,sdk}$",0.18025346128666175,0.06079492701645808,E:\AndroZoo\analyzer\results_v2\stats\hypotheses.csv,"rho,rho_p"

@@ -1,0 +1,20 @@
+{
+  "freeze_timestamp_iso": "2026-10-31T10:51:28.319571+00:00",
+  "file_sha256": {
+    "E:\\AndroZoo\\analyzer\\pipeline_v2\\compute_supp_v2.py": "264ef74aa29d8330cfc554f56748dad6269c09c53b264b90c32732851a37de0f",
+    "E:\\AndroZoo\\analyzer\\pipeline_v2\\stats_v2.py": "fbeb5775f9be9d98da815b210b46a6dda51589ded1cfa5ab017b5cd9b7690bd3",
+    "E:\\AndroZoo\\analyzer\\pipeline_v2\\test_stats_v2.py": "3efe24d23e01c4170240995b39b0ac75b94a460b14dc4a027c7bbb933d04b049",
+    "E:\\AndroZoo\\analyzer\\results_v2\\indicators_supp\\indicators_supp_v2.csv": "a405090f054570e714a92c003315fe06aee298bd34d97ebb8bf2da1a65c948e8",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\analysis_dataset.csv": "2a8f6a5d62d3172a09303b8e87810f357d1a292026d967fc9bf3ed0f4b88999b",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\normality.csv": "63eea3dbb5b9a27687b1cbb7dff463e245b3c6007365ddbac336a29e3ac6a64e",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\hypotheses.csv": "be8b6220a6a34d9eabaf9dc5a3cc8dcc61b4b29dbfcbbefaa0e3a015923d16d8",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\construct_validity.csv": "f5941d9ad14871dd61ee2357050614486f67e354d896854da338fe24e7b7b137",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\sensitivity.csv": "8424709275e44ca73a30d776a1411f7a180d82bd00c39cb3c2ef7ba68b6106ec",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\robustness.csv": "a5248e3c0679f392d3bba13d0ae2f223aa635823ddd0b9e257308a8fe2f2138c",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\stratified.csv": "989aaa2c9ed033e92347cf0084ff67b0df9ca282cede2558563086347663d824",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\interpretation_rule.csv": "9ef75aa1a4789cd66fcca3353d537104b286805c8e9b41aa188a054af996afe0",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\exploratory.csv": "5e2c36b51d1a5269c0c049d419d6c88323a0dafaffff82cb0bb6d805351a0746",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\run_log.txt": "ea805aa155f575743623be03cd8bf87bf3bd57cd009a29232b1173d19fd17bb5"
+  },
+  "statement": "Analyses run as specified in the frozen statistical analysis plan (D-029)."
+}

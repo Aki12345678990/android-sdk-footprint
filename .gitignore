@@ -1,0 +1,46 @@
+# APK, DEX and extracted app files
+*.apk
+*.apk.part
+*.dex
+*.odex
+*.vdex
+*.jar
+apks/
+raw/
+raw_calls/
+raw_manifest/
+nsc_xml/
+apktool_tmp/
+extracted/
+
+# secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*api_key*
+*apikey*
+*credentials*
+secrets/
+
+# virtualenvs and caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.cache/
+cache/
+*.egg-info/
+
+# logs that may contain keys
+*.log
+download_v2_log.csv
+logs/
+
+# not redistributed
+analysis_dataset.csv
+**/analysis_dataset.csv

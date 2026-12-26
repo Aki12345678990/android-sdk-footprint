@@ -1,0 +1,10 @@
+element,quintile,n,median,q1,q3,minimum,maximum,whisker_low,whisker_high,flier,source_file,source_column
+box,Q1,252,18.438764643237487,10.411888379204893,39.02337586609042,0.7380073800738007,93.33333333333333,0.7380073800738007,69.64980544747081,,E:\AndroZoo\analyzer\results_v2\stats\analysis_dataset.csv,"stratum,D"
+flier,Q1,,,,,,,,,93.33333333333333,E:\AndroZoo\analyzer\results_v2\stats\analysis_dataset.csv,"stratum,D"
+flier,Q1,,,,,,,,,83.33333333333333,E:\AndroZoo\analyzer\results_v2\stats\analysis_dataset.csv,"stratum,D"
+box,Q2,252,34.24731912583141,22.43128881987578,46.110426929392446,0.8163265306122449,95.0,0.8163265306122449,76.62957074721781,,E:\AndroZoo\analyzer\results_v2\stats\analysis_dataset.csv,"stratum,D"
+flier,Q2,,,,,,,,,94.89795918367346,E:\AndroZoo\analyzer\results_v2\stats\analysis_dataset.csv,"stratum,D"
+flier,Q2,,,,,,,,,95.0,E:\AndroZoo\analyzer\results_v2\stats\analysis_dataset.csv,"stratum,D"
+box,Q3,252,39.707686882933714,25.027887775966043,53.688912616608654,2.097902097902098,95.29411764705883,2.097902097902098,95.29411764705883,,E:\AndroZoo\analyzer\results_v2\stats\analysis_dataset.csv,"stratum,D"
+box,Q4,252,43.52511785641083,27.100571812983517,55.6526284348865,6.369426751592357,95.77464788732394,6.369426751592357,95.77464788732394,,E:\AndroZoo\analyzer\results_v2\stats\analysis_dataset.csv,"stratum,D"
+box,Q5,252,47.1253705243853,29.596789696270665,59.6604917518379,1.0638297872340425,95.29411764705883,1.0638297872340425,95.29411764705883,,E:\AndroZoo\analyzer\results_v2\stats\analysis_dataset.csv,"stratum,D"

@@ -1,0 +1,7 @@
+check,value,n,t,df,p_greater,significant_0.05,ci95_low,ci95_high,ci95_fallback,criterion,criterion_met
+VIF_P,1.0183943633100827,,,,,,,,,all_VIF<3.3,True
+VIF_A,1.9838743074803558,,,,,,,,,all_VIF<3.3,True
+VIF_N,1.9986836940563135,,,,,,,,,all_VIF<3.3,True
+VIF_all_lt_3.3,True,,,,,,,,,all_VIF<3.3,True
+H05_H15_rho_p_RminusD_M_exp,0.22798431888045484,1260,8.298322804997758,1256,1.347833457329989e-16,True,0.17045539571728976,0.28190287264707053,False,,
+cronbach_alpha_ranked_P_A_N,0.5098859531969167,,,,,,,,,,

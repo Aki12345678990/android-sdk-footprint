@@ -1,0 +1,26 @@
+human_label,pipeline_category,count,source_file,source_column
+third_party_sdk,sdk,99,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+third_party_sdk,unattributed_third_party,24,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+third_party_sdk,obfuscated,14,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+third_party_sdk,framework,1,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+third_party_sdk,first_party,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+first_party,sdk,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+first_party,unattributed_third_party,4,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+first_party,obfuscated,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+first_party,framework,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+first_party,first_party,3,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+framework,sdk,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+framework,unattributed_third_party,1,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+framework,obfuscated,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+framework,framework,12,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+framework,first_party,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+toolchain,sdk,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+toolchain,unattributed_third_party,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+toolchain,obfuscated,10,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+toolchain,framework,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+toolchain,first_party,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+cannot_determine,sdk,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+cannot_determine,unattributed_third_party,5,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+cannot_determine,obfuscated,27,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+cannot_determine,framework,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category
+cannot_determine,first_party,0,E:\AndroZoo\analyzer\results_v2\validation\validation_blind_labelled (version 1).xlsx | E:\AndroZoo\analyzer\results_v2\validation\validation_key.csv,human_label | category

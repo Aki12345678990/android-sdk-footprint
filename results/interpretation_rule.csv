@@ -1,0 +1,6 @@
+hypothesis,primary_rho_p,n_analyses,n_same_sign,n_different_sign,different_sign_analyses
+H01,0.2664512706098681,27,27,0,
+H02,-0.24009668959973302,12,12,0,
+H03,0.3424911975312031,12,12,0,
+H04,0.43668042315695155,12,12,0,
+H06,0.06079492701645808,10,8,2,variant_M_exp_in_H06=-0.06759437881582671;exposure_footprint_strict_nontoolchain_pct_in_H06=-0.1157521624816458

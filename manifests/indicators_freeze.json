@@ -1,0 +1,12 @@
+{
+  "freeze_timestamp_iso": "2026-10-30T17:26:48.198684+00:00",
+  "file_sha256": {
+    "E:\\AndroZoo\\analyzer\\pipeline_v2\\indicators_v2.py": "321eaad3b0d07eb27605a666fb2648e1dcc17d465857387124c9f88945f24ac2",
+    "E:\\AndroZoo\\analyzer\\pipeline_v2\\test_indicators_v2.py": "290085422e073367d93d6e5b5ec5c488e92abc75de5ac59b616cbd208e67f6c0",
+    "E:\\AndroZoo\\analyzer\\results_v2\\indicators\\indicators_v2.csv": "e4dc1b6f2af7cb5eae66ed22ffa46fc7b093af057bcf1bb1dc6a4e2a5ffa0cec",
+    "E:\\AndroZoo\\analyzer\\results_v2\\indicators\\n_host_audit_top100.csv": "60ba0fe8f01c05ca9bda75ea7d5f38c9044f7b4c2c517a55c472804665dac16f",
+    "E:\\AndroZoo\\analyzer\\results_v2\\indicators\\run_log.txt": "93943854e32fc14e2f8f530419d45219335f2ccfb7776044f5612022e14e0569",
+    "E:\\AndroZoo\\analyzer\\results_v2\\indicators\\resource_ref_resolutions.csv": "e98a185d3e777b9e6f6eeb1422ba96c61c13cca48746226c3f96a1533cbb9380"
+  },
+  "statement": "Indicators computed from frozen definitions; no association between SDK footprint and any outcome indicator computed."
+}

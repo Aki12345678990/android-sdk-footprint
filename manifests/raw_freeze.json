@@ -1,0 +1,30 @@
+{
+  "freeze_timestamp_iso": "2026-10-30T12:05:23.314003+00:00",
+  "file_sha256": {
+    "E:\\AndroZoo\\analyzer\\results_v2\\apk_level.csv": "e90c4a206a6748decef335ec071a5c117c825aed0aadc36ee09e6de794a040cc",
+    "E:\\AndroZoo\\analyzer\\results_v2\\sdk_packages_long.csv": "b3c45d823fedf4ac51bfdabd73c0debd1b10f80ab0aa8a64283dc0f873acea35",
+    "E:\\AndroZoo\\analyzer\\results_v2\\api_hits_long.csv": "484ad3227342767ba45c4f6303259e2932a1ad4cde34b8157dae28af527ad46d",
+    "E:\\AndroZoo\\analyzer\\results_v2\\hosts_long.csv": "2487d2b2d6b8bde6e8dbfea81e69a42e471a55fdd4f8981d7f3dc514ca9ff410",
+    "E:\\AndroZoo\\analyzer\\results_v2\\components_long.csv": "fd869c257713bbd953192d1b2c90209e959aa9b6d9c9ca0846c1741c8a9328e3",
+    "E:\\AndroZoo\\analyzer\\results_v2\\unattributed_roots.csv": "538f0e85c058e706bbdc8189d82971c0b3475e99a6ae53c138fba158832feda7",
+    "E:\\AndroZoo\\analyzer\\results_v2\\errors_long.csv": "9aae2dc0a49ed1899de7e7948cb8d9c8bd9517637568137257d0f5d30fd995f9",
+    "E:\\AndroZoo\\analyzer\\results_v2\\package_assignments.csv": "795fe2b8aaff317090db572b98328136da4685d7e9992094b26e0983d7934a01",
+    "E:\\AndroZoo\\analyzer\\results_v2\\analytic_sample.csv": "2102eeb6f79d6e479880d652dff2190f7f0abe1f0d1776d5558a17dcbe87580d",
+    "E:\\AndroZoo\\analyzer\\results_v2\\consort_flow.json": "e45ab9718ac2dfb6db51cf057c54fc0c18b540b6d1ec5519a38f9a9fcf7d1f58",
+    "E:\\AndroZoo\\analyzer\\pipeline_v2\\extract_v2.py": "f8a2933b32e1d50a999769e3400fe9e9aaac593dd82d0058cf01d14247901fcc",
+    "E:\\AndroZoo\\analyzer\\pipeline_v2\\aggregate_v2.py": "097cb9ed5cbd7cf2aa3368a0bbd8e16f7b9fbb2ff9a6443415f96e1056ec4a16"
+  },
+  "row_count": {
+    "E:\\AndroZoo\\analyzer\\results_v2\\apk_level.csv": 1710,
+    "E:\\AndroZoo\\analyzer\\results_v2\\sdk_packages_long.csv": 406216,
+    "E:\\AndroZoo\\analyzer\\results_v2\\api_hits_long.csv": 8445,
+    "E:\\AndroZoo\\analyzer\\results_v2\\hosts_long.csv": 59628,
+    "E:\\AndroZoo\\analyzer\\results_v2\\components_long.csv": 81033,
+    "E:\\AndroZoo\\analyzer\\results_v2\\unattributed_roots.csv": 24593,
+    "E:\\AndroZoo\\analyzer\\results_v2\\errors_long.csv": 78,
+    "E:\\AndroZoo\\analyzer\\results_v2\\package_assignments.csv": 135902,
+    "E:\\AndroZoo\\analyzer\\results_v2\\analytic_sample.csv": 1710,
+    "E:\\AndroZoo\\analyzer\\results_v2\\consort_flow.json": null
+  },
+  "statement": "Raw extraction outputs hashed before any outcome indicator rules (A, P, M) were defined or applied."
+}

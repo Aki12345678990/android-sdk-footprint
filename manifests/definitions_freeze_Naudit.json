@@ -1,0 +1,11 @@
+{
+  "freeze_timestamp_iso": "2026-10-31T10:34:07.956027+00:00",
+  "file_sha256": {
+    "E:\\AndroZoo\\analyzer\\definitions\\n_audit_denylist_v1.csv": "d68e1eca5718ca1aa3a152a1033d3c8955c29a5b99b07bb461efb84ea0dadf31"
+  },
+  "decision_log_sha256": "cc687324bd4246607033d5be79d0f4bbdd477bb4fd32c647095348c6deb638a1",
+  "decision_ids": [
+    "D-030"
+  ],
+  "statement": "N audit frozen before N_audited was computed and before any association between SDK footprint and any outcome indicator was computed."
+}

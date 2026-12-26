@@ -1,0 +1,136 @@
+{
+  "run_timestamp_utc": "2026-11-24T19:58:53Z",
+  "python_version": "3.12.10",
+  "matplotlib_version": "3.9.2",
+  "font": "Times New Roman",
+  "input_sha256": {
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\analysis_dataset.csv": "2a8f6a5d62d3172a09303b8e87810f357d1a292026d967fc9bf3ed0f4b88999b",
+    "E:\\AndroZoo\\analyzer\\results_v2\\validation\\validation_blind_labelled (version 1).xlsx": "debc36d0cfc0f32060487fe78c662ad9f0aa1766868884dd2e07ddfc7f85b428",
+    "E:\\AndroZoo\\analyzer\\results_v2\\validation\\validation_key.csv": "265a70d0d81b133de64ee539aaf67ef1846340b33a985796afdbeb820e7cc216",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\hypotheses.csv": "be8b6220a6a34d9eabaf9dc5a3cc8dcc61b4b29dbfcbbefaa0e3a015923d16d8",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\sensitivity.csv": "8424709275e44ca73a30d776a1411f7a180d82bd00c39cb3c2ef7ba68b6106ec",
+    "E:\\AndroZoo\\analyzer\\results_v2\\stats\\robustness.csv": "a5248e3c0679f392d3bba13d0ae2f223aa635823ddd0b9e257308a8fe2f2138c"
+  },
+  "output_sha256": {
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig1_data.csv": "9534f5199044a0214c6f9ed115c3dd42b7f47dbc00162caaaa89334e84b48483",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig1_validation_matrix.pdf": "794636b1050036f585c0943473683b1e38fbf88ffd8bc4cb192584dc72cdf916",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig1_validation_matrix.png": "2c5acbb72346256169713e8daf35d7ec305d0ee015aa80fc7b6dd5dd78c7f6ce",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig1_validation_matrix.svg": "a5f082c3f3d2e524bcdbcc72bbcc34f42cdcd9d33e59cceb676d07179960d3ac",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig2_data.csv": "d4c55b615e79937d2070765bedf5f1e0db508d5c7e7d3928cbb27add49b4ad35",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig2_primary_forest.pdf": "de301689a27d44f9c40723281fd46bfd07246223dc382cf3206fb348654412aa",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig2_primary_forest.png": "cec4731f94ee08ce54bbbeb53bd2ec00757ede4f27272f3160fdcb17691e652d",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig2_primary_forest.svg": "aeb9df01d64d336efaa9ce05e42cbda5b3c15011ffc8476237cedfff9f2f176f",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig3_data.csv": "2545a89803f4ac0f182a6c45d24ad15c3359cf1066594e3c85892fc190e6a035",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig3_size_adjustment.pdf": "cf55de27213c69cbba8d8cfd81495b9e9074f7335f0557193e9fdb7a8e402f74",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig3_size_adjustment.png": "745b74c8a6701a72e1f694c4773df6c25cf80a2419d54ba70ddad3d8db8d2210",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig3_size_adjustment.svg": "308e98ef78125b8067c4cd6f7bfd10f01a01b14a816f72ee4d3d59f4b3ae105b",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig4_data.csv": "0052e190c85cff998a5e59e4526749a25648f55ae0e1622b1af88e87eb05a62a",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig4_robustness.pdf": "b9b92dfc60d06675c0070cc25b3ffd17116e0af2ee3d904c2ce48cc2e2e15abf",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig4_robustness.png": "556e831f0958c1c8550e38db38f845947ac86939c002bcbb6af88667613cacaf",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig4_robustness.svg": "d9160dea3f1751ee111a2c37a025067576f0dbe3f41edc8b19fce9d6bbc5d890",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig5_data.csv": "7fdfed0d7108775238c0479058b486bdfdcac6eb1de246daaa2ff7bf22e88ddb",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig5_obfuscation.pdf": "95da909b570d1a9f8c90b76eac763c8878e1a865196f52365e9d148cd0d0bf08",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig5_obfuscation.png": "df7c237ee79941a251ba2a580e02a0c7b48dd645f1689fb73396ad04499d915a",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig5_obfuscation.svg": "41c2df6b133af17d38e7650d01bedf3f28b084d1210742ed4de77e7cf5fafd1b",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig6_data.csv": "a4f848f4d8509cce0bac400157863792e39bdfa215360b587d89eccaa27b122b",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig6_footprint_by_size.pdf": "7e0e499a84512d8a764f1c7cd7b58c709bdb2247a3df4dcd0f8c3a23b4ede4e7",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig6_footprint_by_size.png": "f29230ed9f9e811a94c8b06719fbf7247c44a180a85d06396d66da2e2715c47d",
+    "E:\\AndroZoo\\analyzer\\results_v2\\figures\\fig6_footprint_by_size.svg": "161b4038d637446113a6c815fbff5ec019487305d9a4db2203f323cf7e224457"
+  },
+  "figures": {
+    "fig1_validation_matrix": {
+      "status": "OK",
+      "source_files": [
+        "E:\\AndroZoo\\analyzer\\results_v2\\validation\\validation_blind_labelled (version 1).xlsx",
+        "E:\\AndroZoo\\analyzer\\results_v2\\validation\\validation_key.csv"
+      ],
+      "columns": [
+        "item_id",
+        "human_label",
+        "category"
+      ],
+      "n_merged": 200
+    },
+    "fig2_primary_forest": {
+      "status": "OK",
+      "source_files": [
+        "E:\\AndroZoo\\analyzer\\results_v2\\stats\\hypotheses.csv"
+      ],
+      "columns": [
+        "hypothesis",
+        "rho_p",
+        "ci99_low",
+        "ci99_high",
+        "ci95_low",
+        "ci95_high"
+      ]
+    },
+    "fig3_size_adjustment": {
+      "status": "OK",
+      "source_files": [
+        "E:\\AndroZoo\\analyzer\\results_v2\\stats\\hypotheses.csv"
+      ],
+      "columns": [
+        "hypothesis",
+        "rho",
+        "rho_p"
+      ]
+    },
+    "fig4_robustness": {
+      "status": "OK",
+      "source_files": [
+        "E:\\AndroZoo\\analyzer\\results_v2\\stats\\hypotheses.csv",
+        "E:\\AndroZoo\\analyzer\\results_v2\\stats\\sensitivity.csv",
+        "E:\\AndroZoo\\analyzer\\results_v2\\stats\\robustness.csv"
+      ],
+      "columns": [
+        "hypothesis",
+        "label",
+        "exposure",
+        "outcome",
+        "n",
+        "rho_p"
+      ],
+      "n_plotted_analyses_per_hypothesis": {
+        "H01": 27,
+        "H02": 12,
+        "H03": 12,
+        "H04": 12,
+        "H06": 10
+      },
+      "n_opposite_sign_to_primary": {
+        "H01": 0,
+        "H02": 0,
+        "H03": 0,
+        "H04": 0,
+        "H06": 2
+      },
+      "primary_marker_included_in_counts": false
+    },
+    "fig5_obfuscation": {
+      "status": "OK",
+      "source_files": [
+        "E:\\AndroZoo\\analyzer\\results_v2\\stats\\analysis_dataset.csv"
+      ],
+      "columns": [
+        "included",
+        "stratum",
+        "obfuscation_share",
+        "D"
+      ],
+      "n": 1260
+    },
+    "fig6_footprint_by_size": {
+      "status": "OK",
+      "source_files": [
+        "E:\\AndroZoo\\analyzer\\results_v2\\stats\\analysis_dataset.csv"
+      ],
+      "columns": [
+        "included",
+        "stratum",
+        "D"
+      ],
+      "n_per_quintile": 252
+    }
+  }
+}

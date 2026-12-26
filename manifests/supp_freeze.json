@@ -1,0 +1,21 @@
+{
+  "freeze_timestamp_iso": "2026-10-30T12:29:53.711791+00:00",
+  "file_sha256": {
+    "E:\\AndroZoo\\analyzer\\results_v2\\supp\\permissions_full_long.csv": "9ad9d3643d1961c43f774da6bde02d63c6d382f908c30ae59032359c625d8ee8",
+    "E:\\AndroZoo\\analyzer\\results_v2\\supp\\application_attrs.csv": "306b9eb8832ef8987fd0041ba7713c2d1de78d7a5d69f49c044822fcec0bd7a1",
+    "E:\\AndroZoo\\analyzer\\results_v2\\supp\\supp_errors.csv": "9acf36204d13b2b93994ca7274a5e919666a09e470108bd109013476b6b1bee4",
+    "E:\\AndroZoo\\analyzer\\pipeline_v2\\extract_supp_v2.py": "90158c511317a57f8800ea57a6ab7a69939693ae646bd2eed0cb73ffdc7046c7"
+  },
+  "row_count": {
+    "E:\\AndroZoo\\analyzer\\results_v2\\supp\\permissions_full_long.csv": 20660,
+    "E:\\AndroZoo\\analyzer\\results_v2\\supp\\application_attrs.csv": 1260,
+    "E:\\AndroZoo\\analyzer\\results_v2\\supp\\supp_errors.csv": 0,
+    "E:\\AndroZoo\\analyzer\\pipeline_v2\\extract_supp_v2.py": null
+  },
+  "extract_supp_v2_sha256": "90158c511317a57f8800ea57a6ab7a69939693ae646bd2eed0cb73ffdc7046c7",
+  "nsc_recovered_sha256": {},
+  "missing_files": [
+    "E:\\AndroZoo\\analyzer\\results_v2\\supp\\nsc_recovery_log.csv"
+  ],
+  "statement": "Supplementary manifest facts extracted and hashed before P and M rules were frozen or applied."
+}

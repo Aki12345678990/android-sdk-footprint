@@ -1,0 +1,13 @@
+{
+  "freeze_timestamp_iso": "2026-10-30T13:23:15.685349+00:00",
+  "file_sha256": {
+    "E:\\AndroZoo\\analyzer\\definitions\\indicator_definitions_P_M_v2.md": "fa37c5207af18e10f5069c592a7700d21380b2ffc8bd11875d66a9e744bd02f9",
+    "E:\\AndroZoo\\analyzer\\definitions\\dangerous_permissions_v2.csv": "5a5cbb4c9a5755f92724d4f0d91cee28ceb15adef30369b756f2b8184073fe8a"
+  },
+  "decision_log_sha256": "c88fb1a6034f700c0988355033368ee9aa7cff31b0bdb5f6e8e9101ba78f5e71",
+  "decision_ids": [
+    "D-023",
+    "D-024"
+  ],
+  "statement": "Definitions of P and M frozen before either indicator was computed and before any association between SDK footprint and any outcome indicator was computed."
+}

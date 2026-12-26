@@ -1,0 +1,115 @@
+N_INCLUDED 1260
+SHAPIRO D n=1260 W=0.973532807580681 p=1.9787066420581098e-14
+SHAPIRO R_minusD n=1260 W=0.9796054988260866 p=2.407610152586505e-12
+SHAPIRO P n=1260 W=0.8841414025222086 p=1.1219896256718921e-29
+SHAPIRO A n=1260 W=0.6343587123625964 p=1.324575197533782e-45
+SHAPIRO N n=1260 W=0.8156805740192984 p=1.106800390306279e-35
+SHAPIRO M_exp_sdk n=1260 W=0.7169163664102381 p=9.486280320331522e-42
+SHAPIRO M_exp n=1260 W=0.6023350819314901 p=6.589251872034787e-47
+SHAPIRO n_methods_defined n=1260 W=0.8373682569186729 p=5.254743676868145e-34
+SHAPIRO apk_bytes_disk n=1260 W=0.7132935970463363 p=6.161857481858049e-42
+HYP H01 rho=0.44089032215064533 rho_p=0.2664512706098681 p_two=6.875367435022141e-22 p_bonf=3.4376837175110704e-21 sig=True
+HYP H02 rho=-0.07470172801569004 rho_p=-0.24009668959973302 p_two=5.926809548061721e-18 p_bonf=2.963404774030861e-17 sig=True
+HYP H03 rho=0.45727017619733124 rho_p=0.3424911975312031 p_two=6.105547224399702e-36 p_bonf=3.052773612199851e-35 sig=True
+HYP H04 rho=0.5504356955149282 rho_p=0.43668042315695155 p_two=1.0161867222887337e-59 p_bonf=5.080933611443668e-59 sig=True
+HYP H06 rho=0.18025346128666175 rho_p=0.06079492701645808 p_two=0.031072464688750374 p_bonf=0.15536232344375187 sig=False
+VIF {'P': 1.0183943633100827, 'A': 1.9838743074803558, 'N': 1.9986836940563135} criterion_met=True
+H05 rho_p=0.22798431888045484 p_greater=1.347833457329989e-16 sig=True
+CRONBACH 0.5098859531969167
+SENS RminusD_weight_P_plus10 H01 rho_p=0.23430954593923325 n=1260
+SENS RminusD_weight_P_minus10 H01 rho_p=0.2949465715919578 n=1260
+SENS RminusD_weight_A_plus10 H01 rho_p=0.27768709073910813 n=1260
+SENS RminusD_weight_A_minus10 H01 rho_p=0.2518429013374999 n=1260
+SENS RminusD_weight_N_plus10 H01 rho_p=0.2833469597859446 n=1260
+SENS RminusD_weight_N_minus10 H01 rho_p=0.24811410722476948 n=1260
+SENS RminusD_loo_without_N H01 rho_p=0.07262407283715878 n=1260
+SENS RminusD_loo_without_A H01 rho_p=0.09939847060301943 n=1260
+SENS RminusD_loo_without_P H01 rho_p=0.4411359127487979 n=1260
+SENS variant_P_ext_in_H02 H02 rho_p=-0.2405612532235676 n=1260
+SENS H01_RminusD_with_P_ext H01 rho_p=0.2662197052386452 n=1260
+SENS variant_P_declared_in_H02 H02 rho_p=-0.2394987578453023 n=1260
+SENS H01_RminusD_with_P_declared H01 rho_p=0.26684864151509324 n=1260
+SENS variant_P_no_storage_in_H02 H02 rho_p=-0.23549513327988195 n=1260
+SENS H01_RminusD_with_P_no_storage H01 rho_p=0.27724785376213346 n=1260
+SENS variant_A_union_in_H03 H03 rho_p=0.3244491385737506 n=1260
+SENS H01_RminusD_with_A_union H01 rho_p=0.25644909452122894 n=1260
+SENS variant_A_noncond_in_H03 H03 rho_p=0.3433401142485763 n=1260
+SENS H01_RminusD_with_A_noncond H01 rho_p=0.26700122981945107 n=1260
+SENS variant_A_calls_in_H03 H03 rho_p=0.38338409730818696 n=1260
+SENS H01_RminusD_with_A_calls H01 rho_p=0.29503716294753146 n=1260
+SENS variant_N_frozen_in_H04 H04 rho_p=0.4347258348341412 n=1260
+SENS H01_RminusD_with_N_frozen H01 rho_p=0.2643848699699902 n=1260
+SENS variant_N_reg_in_H04 H04 rho_p=0.4124261843695941 n=1260
+SENS H01_RminusD_with_N_reg H01 rho_p=0.2504144062314417 n=1260
+SENS variant_N_audited_in_H04 H04 rho_p=0.45726424090992 n=1260
+SENS H01_RminusD_with_N_audited H01 rho_p=0.27899759018497583 n=1260
+SENS variant_M_exp_in_H06 H06 rho_p=-0.06759437881582671 n=1260
+SENS exposure_footprint_inclusive_pct_in_H01 H01 rho_p=0.26278706707840466 n=1260
+SENS exposure_footprint_inclusive_pct_in_H02 H02 rho_p=-0.11346187136279062 n=1260
+SENS exposure_footprint_inclusive_pct_in_H03 H03 rho_p=0.2919572032982782 n=1260
+SENS exposure_footprint_inclusive_pct_in_H04 H04 rho_p=0.33739568935202113 n=1260
+SENS exposure_footprint_inclusive_pct_in_H06 H06 rho_p=0.030591135144474143 n=1260
+SENS exposure_footprint_strict_nontoolchain_pct_in_H01 H01 rho_p=0.02231493812945661 n=1260
+SENS exposure_footprint_strict_nontoolchain_pct_in_H02 H02 rho_p=-0.33625867201686843 n=1260
+SENS exposure_footprint_strict_nontoolchain_pct_in_H03 H03 rho_p=0.21086854859832202 n=1260
+SENS exposure_footprint_strict_nontoolchain_pct_in_H04 H04 rho_p=0.21338891490446105 n=1260
+SENS exposure_footprint_strict_nontoolchain_pct_in_H06 H06 rho_p=-0.1157521624816458 n=1260
+SENS exposure_footprint_service_pct_in_H01 H01 rho_p=0.41375338344952284 n=1260
+SENS exposure_footprint_service_pct_in_H02 H02 rho_p=-0.3588376154549174 n=1260
+SENS exposure_footprint_service_pct_in_H03 H03 rho_p=0.5043686270035581 n=1260
+SENS exposure_footprint_service_pct_in_H04 H04 rho_p=0.7002893062171398 n=1260
+SENS exposure_footprint_service_pct_in_H06 H06 rho_p=0.15864425419081737 n=1260
+N_NATIVE_ONLY 648
+OBFUSCATION_P75 0.4944916204547943
+N_ELIGIBILITY 1259
+N_EXCLUDE_OBF_TOPQ 945
+N_EXCLUDE_WHITELABEL_TRUE 641
+ROB native_only H01 rho_p=0.3227922915684873 n=648
+ROB framework_covariate H01 rho_p=0.26800768599255076 n=1260
+ROB exclude_obfuscation_top_quartile H01 rho_p=0.2956644121779864 n=945
+ROB exclude_white_label_proxy_true H01 rho_p=0.3017690995334216 n=641
+ROB native_only H02 rho_p=-0.1354678982361628 n=648
+ROB framework_covariate H02 rho_p=-0.24057012800123317 n=1260
+ROB exclude_obfuscation_top_quartile H02 rho_p=-0.1747742366191679 n=945
+ROB exclude_white_label_proxy_true H02 rho_p=-0.025702053013632133 n=641
+ROB native_only H03 rho_p=0.28135277820590704 n=648
+ROB framework_covariate H03 rho_p=0.33979159432724537 n=1260
+ROB exclude_obfuscation_top_quartile H03 rho_p=0.3163516089862875 n=945
+ROB exclude_white_label_proxy_true H03 rho_p=0.2956759026095963 n=641
+ROB native_only H04 rho_p=0.47484046296348204 n=648
+ROB framework_covariate H04 rho_p=0.44197539582475137 n=1260
+ROB exclude_obfuscation_top_quartile H04 rho_p=0.4446830017163707 n=945
+ROB exclude_white_label_proxy_true H04 rho_p=0.3650918873256578 n=641
+ROB native_only H06 rho_p=0.14928957022381859 n=648
+ROB framework_covariate H06 rho_p=0.04670233439694361 n=1260
+ROB exclude_obfuscation_top_quartile H06 rho_p=0.18559014558943715 n=945
+ROB exclude_white_label_proxy_true H06 rho_p=0.1439782801731509 n=641
+N_STRATA 15
+STRAT_POOLED H01 r=0.36318099211389254 n=1260 skipped=[]
+STRAT_POOLED H02 r=-0.0928894184544899 n=1260 skipped=[]
+STRAT_POOLED H03 r=0.3731549542439614 n=1260 skipped=[]
+STRAT_POOLED H04 r=0.4996213753059038 n=1260 skipped=[]
+STRAT_POOLED H06 r=0.12058341864478368 n=1260 skipped=[]
+ROB eligibility_sample H01 rho_p=0.2974630306860663 n=1259
+ROB eligibility_sample H02 rho_p=-0.20858809872878792 n=1259
+ROB eligibility_sample H03 rho_p=0.3580929846312776 n=1259
+ROB eligibility_sample H04 rho_p=0.4664590377628215 n=1259
+ROB eligibility_sample H06 rho_p=0.07381805671197068 n=1259
+ROB M_flags_all_1260 exploratory rho_p=0.06926168332637801 n=1260
+N_EXCLUDE_NSC_RECOVERED 1202
+ROB M_flags_exclude_nsc_recovered_apktool exploratory rho_p=0.07134450443656162 n=1202
+INTERP H01 n=27 same=27 diff=[]
+INTERP H02 n=12 same=12 diff=[]
+INTERP H03 n=12 same=12 diff=[]
+INTERP H04 n=12 same=12 diff=[]
+INTERP H06 n=10 same=8 diff=['variant_M_exp_in_H06=-0.06759437881582671', 'exposure_footprint_strict_nontoolchain_pct_in_H06=-0.1157521624816458']
+EXPL rho_p D M_flags = 0.06926168332637801
+EXPL rho_p D A_all = 0.1695618192210039
+EXPL rho_p D N_all = 0.10716274050973901
+CALLSITES_MAPPED_TOTAL 24265
+CALLSITES first_party count=835 share=0.034411704100556356
+CALLSITES framework count=358 share=0.014753760560478054
+CALLSITES obfuscated count=1855 share=0.07644755821141562
+CALLSITES sdk count=6661 share=0.2745106119925819
+CALLSITES toolchain count=10126 share=0.41730888110447145
+CALLSITES unattributed_third_party count=4430 share=0.1825674840304966

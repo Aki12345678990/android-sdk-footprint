@@ -1,0 +1,9 @@
+{
+  "freeze_timestamp_iso": "2026-10-30T12:09:59.304536+00:00",
+  "raw_calls_dir": "E:\\AndroZoo\\analyzer\\results_v2\\raw_calls",
+  "raw_json_dir": "E:\\AndroZoo\\analyzer\\results_v2\\raw",
+  "n_raw_calls_files": 1709,
+  "n_raw_json_files": 1710,
+  "raw_files_manifest_sha256": "4e589588476babaf7c3f2d72afe9c926a34272fc01c55029648be6528b4c4e95",
+  "statement": "Per-APK raw call records and raw manifest JSON hashed before any outcome indicator rules (A, P, M) were defined or applied. Supplements raw_freeze.json."
+}

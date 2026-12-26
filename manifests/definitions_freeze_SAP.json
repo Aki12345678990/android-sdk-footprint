@@ -1,0 +1,11 @@
+{
+  "freeze_timestamp_iso": "2026-10-31T10:24:55.377431+00:00",
+  "file_sha256": {
+    "E:\\AndroZoo\\analyzer\\definitions\\statistical_analysis_plan_v1.md": "8bb7f0850bd34ee1a2cc610b323a4c997b1598e566121929eb72de5b8818f14e"
+  },
+  "decision_log_sha256": "26cfffaacd5a556eb89d927d5e5aaf7ee4872f8b11d896233a5f05807a7e4610",
+  "decision_ids": [
+    "D-029"
+  ],
+  "statement": "Statistical analysis plan frozen before any association between SDK footprint and any outcome indicator was computed."
+}

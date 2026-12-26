@@ -1,0 +1,15 @@
+{
+  "freeze_timestamp_iso": "2026-10-30T14:36:48.104546+00:00",
+  "file_sha256": {
+    "E:\\AndroZoo\\analyzer\\definitions\\indicator_definition_N_v1.md": "54e71ecf5ff0d85d7080a0d3d021264cf587f62c50a7a618340ad14bf1ac36cd",
+    "E:\\AndroZoo\\analyzer\\definitions\\n_host_extension_denylist_v1.csv": "97e64ec8976f2def78eb549eae9f340a577f795f651e61ad876f9caffb4ebd92",
+    "E:\\AndroZoo\\analyzer\\definitions\\public_suffix_list_9dfbe81.dat": "d3e6243b51695327984abb3e2a5aa7077096867f75121e031e6a5a3840ca8bcd"
+  },
+  "public_suffix_list_commit": "9dfbe81931367b3f0af21035c36ae7eeb830dd88",
+  "public_suffix_list_url": "https://raw.githubusercontent.com/publicsuffix/list/9dfbe81931367b3f0af21035c36ae7eeb830dd88/public_suffix_list.dat",
+  "decision_log_sha256": "88cceeb4e92d88dc632f111f77cd62dcdc5fa7729156bac5e19fccd5353fd71e",
+  "decision_ids": [
+    "D-027"
+  ],
+  "statement": "Definition of N frozen before any analysis of N and before any association between SDK footprint and any outcome indicator was computed."
+}

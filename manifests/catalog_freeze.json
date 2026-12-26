@@ -1,0 +1,17 @@
+{
+  "freeze_timestamp_iso": "2026-10-24T15:35:09.491276+00:00",
+  "sdk_catalog_csv_sha256": "1327e3e6d92988fe1c2daa7c13badb9a32c0cfef4288899a4fff720aa28e5c10",
+  "config_v2_py_sha256": "51e9ebae848b07c14e19e8cef675081f66fd1b7ef6718ddd383ea2ceafc6664a",
+  "classify_v2_py_sha256": "56d025ec08db0e976ac031b83271bd3cf341fcf2dbf05097026a64b576eba52d",
+  "catalog_row_count": 484,
+  "catalog_rows_per_source": {
+    "v1_config": 59,
+    "v2_added": 1,
+    "v2_curation_round2": 116,
+    "v2_curation_round3": 234,
+    "v2_curation_round3b": 12,
+    "v2_pilot_curation": 62
+  },
+  "statement": "Frozen before any association between SDK footprint and outcome indicators was computed.",
+  "validation_key_sha256": "265a70d0d81b133de64ee539aaf67ef1846340b33a985796afdbeb820e7cc216"
+}
