@@ -1,0 +1,151 @@
+source,quantity,hypothesis,published,recomputed,abs_difference,result
+hypotheses,rho,H01,0.440890,0.440889,8.9e-07,agree
+hypotheses,rho_p,H01,0.266451,0.266451,7.6e-07,agree
+hypotheses,t,H01,9.797243,9.797213,3.0e-05,agree
+hypotheses,rho,H02,-0.074702,-0.074702,1.4e-17,agree
+hypotheses,rho_p,H02,-0.240097,-0.240097,2.8e-17,agree
+hypotheses,t,H02,-8.765447,-8.765447,1.8e-15,agree
+hypotheses,rho,H03,0.457270,0.457270,5.6e-17,agree
+hypotheses,rho_p,H03,0.342491,0.342491,1.1e-16,agree
+hypotheses,t,H03,12.919263,12.919263,5.3e-15,agree
+hypotheses,rho,H04,0.550436,0.550436,1.1e-16,agree
+hypotheses,rho_p,H04,0.436680,0.436680,1.7e-16,agree
+hypotheses,t,H04,17.202875,17.202875,1.1e-14,agree
+hypotheses,rho,H06,0.180253,0.180253,5.6e-17,agree
+hypotheses,rho_p,H06,0.060795,0.060795,4.9e-17,agree
+hypotheses,t,H06,2.158570,2.158570,1.8e-15,agree
+construct_validity,VIF_P,H05,1.018394,1.018394,0.0e+00,agree
+construct_validity,VIF_A,H05,1.983874,1.983874,2.2e-16,agree
+construct_validity,VIF_N,H05,1.998684,1.998684,4.4e-16,agree
+construct_validity,H05_H15_rho_p_RminusD_M_exp,H05,0.227984,0.228017,3.3e-05,agree
+construct_validity,cronbach_alpha_ranked_P_A_N,H05,0.509886,0.509886,1.1e-16,agree
+sensitivity,RminusD_weight_P_plus10,H01,0.234310,0.234310,2.9e-07,agree
+sensitivity,RminusD_weight_P_minus10,H01,0.294947,0.294941,5.8e-06,agree
+sensitivity,RminusD_weight_A_plus10,H01,0.277687,0.277690,3.3e-06,agree
+sensitivity,RminusD_weight_A_minus10,H01,0.251843,0.251817,2.6e-05,agree
+sensitivity,RminusD_weight_N_plus10,H01,0.283347,0.283342,4.6e-06,agree
+sensitivity,RminusD_weight_N_minus10,H01,0.248114,0.248116,2.0e-06,agree
+sensitivity,RminusD_loo_without_N,H01,0.072624,0.072624,2.8e-17,agree
+sensitivity,RminusD_loo_without_A,H01,0.099398,0.099384,1.4e-05,agree
+sensitivity,RminusD_loo_without_P,H01,0.441136,0.441167,3.1e-05,agree
+sensitivity,variant_P_ext_in_H02,H02,-0.240561,-0.240561,5.6e-17,agree
+sensitivity,H01_RminusD_with_P_ext,H01,0.266220,0.266231,1.1e-05,agree
+sensitivity,variant_P_declared_in_H02,H02,-0.239499,-0.239499,2.8e-17,agree
+sensitivity,H01_RminusD_with_P_declared,H01,0.266849,0.266862,1.3e-05,agree
+sensitivity,variant_P_no_storage_in_H02,H02,-0.235495,-0.235495,0.0e+00,agree
+sensitivity,H01_RminusD_with_P_no_storage,H01,0.277248,0.277196,5.1e-05,agree
+sensitivity,variant_A_union_in_H03,H03,0.324449,0.324449,0.0e+00,agree
+sensitivity,H01_RminusD_with_A_union,H01,0.256449,0.256438,1.2e-05,agree
+sensitivity,variant_A_noncond_in_H03,H03,0.343340,0.343340,5.6e-17,agree
+sensitivity,H01_RminusD_with_A_noncond,H01,0.267001,0.266978,2.3e-05,agree
+sensitivity,variant_A_calls_in_H03,H03,0.383384,0.383384,5.6e-17,agree
+sensitivity,H01_RminusD_with_A_calls,H01,0.295037,0.295056,1.9e-05,agree
+sensitivity,variant_N_frozen_in_H04,H04,0.434726,0.434726,5.6e-17,agree
+sensitivity,H01_RminusD_with_N_frozen,H01,0.264385,0.264395,9.9e-06,agree
+sensitivity,variant_N_reg_in_H04,H04,0.412426,0.412426,5.6e-17,agree
+sensitivity,H01_RminusD_with_N_reg,H01,0.250414,0.250412,2.3e-06,agree
+sensitivity,variant_N_audited_in_H04,H04,0.457264,0.457264,5.6e-17,agree
+sensitivity,H01_RminusD_with_N_audited,H01,0.278998,0.278986,1.2e-05,agree
+sensitivity,variant_M_exp_in_H06,H06,-0.067594,-0.067594,1.4e-17,agree
+sensitivity,exposure_footprint_inclusive_pct_in_H01,H01,0.262787,0.262804,1.7e-05,agree
+sensitivity,exposure_footprint_inclusive_pct_in_H02,H02,-0.113462,-0.113462,2.8e-17,agree
+sensitivity,exposure_footprint_inclusive_pct_in_H03,H03,0.291957,0.291957,1.7e-16,agree
+sensitivity,exposure_footprint_inclusive_pct_in_H04,H04,0.337396,0.337396,5.6e-17,agree
+sensitivity,exposure_footprint_inclusive_pct_in_H06,H06,0.030591,0.030591,3.5e-18,agree
+sensitivity,exposure_footprint_strict_nontoolchain_pct_in_H01,H01,0.022315,0.022305,9.9e-06,agree
+sensitivity,exposure_footprint_strict_nontoolchain_pct_in_H02,H02,-0.336259,-0.336259,1.1e-16,agree
+sensitivity,exposure_footprint_strict_nontoolchain_pct_in_H03,H03,0.210869,0.210869,0.0e+00,agree
+sensitivity,exposure_footprint_strict_nontoolchain_pct_in_H04,H04,0.213389,0.213389,5.6e-17,agree
+sensitivity,exposure_footprint_strict_nontoolchain_pct_in_H06,H06,-0.115752,-0.115752,1.4e-17,agree
+sensitivity,exposure_footprint_service_pct_in_H01,H01,0.413753,0.413740,1.4e-05,agree
+sensitivity,exposure_footprint_service_pct_in_H02,H02,-0.358838,-0.358838,0.0e+00,agree
+sensitivity,exposure_footprint_service_pct_in_H03,H03,0.504369,0.504369,1.1e-16,agree
+sensitivity,exposure_footprint_service_pct_in_H04,H04,0.700289,0.700289,2.2e-16,agree
+sensitivity,exposure_footprint_service_pct_in_H06,H06,0.158644,0.158644,5.6e-17,agree
+robustness,native_only,H01,0.322792,0.322783,9.3e-06,agree
+robustness,native_only n,H01,648.000000,648.000000,0.0e+00,agree
+robustness,framework_covariate,H01,0.268008,0.268007,7.2e-07,agree
+robustness,framework_covariate n,H01,1260.000000,1260.000000,0.0e+00,agree
+robustness,exclude_obfuscation_top_quartile,H01,0.295664,0.295660,4.0e-06,agree
+robustness,exclude_obfuscation_top_quartile n,H01,945.000000,945.000000,0.0e+00,agree
+robustness,exclude_white_label_proxy_true,H01,0.301769,0.301799,3.0e-05,agree
+robustness,exclude_white_label_proxy_true n,H01,641.000000,641.000000,0.0e+00,agree
+robustness,native_only,H02,-0.135468,-0.135468,5.6e-17,agree
+robustness,native_only n,H02,648.000000,648.000000,0.0e+00,agree
+robustness,framework_covariate,H02,-0.240570,-0.240570,5.6e-17,agree
+robustness,framework_covariate n,H02,1260.000000,1260.000000,0.0e+00,agree
+robustness,exclude_obfuscation_top_quartile,H02,-0.174774,-0.174774,2.8e-17,agree
+robustness,exclude_obfuscation_top_quartile n,H02,945.000000,945.000000,0.0e+00,agree
+robustness,exclude_white_label_proxy_true,H02,-0.025702,-0.025702,0.0e+00,agree
+robustness,exclude_white_label_proxy_true n,H02,641.000000,641.000000,0.0e+00,agree
+robustness,native_only,H03,0.281353,0.281353,1.7e-16,agree
+robustness,native_only n,H03,648.000000,648.000000,0.0e+00,agree
+robustness,framework_covariate,H03,0.339792,0.339792,5.6e-17,agree
+robustness,framework_covariate n,H03,1260.000000,1260.000000,0.0e+00,agree
+robustness,exclude_obfuscation_top_quartile,H03,0.316352,0.316352,1.1e-16,agree
+robustness,exclude_obfuscation_top_quartile n,H03,945.000000,945.000000,0.0e+00,agree
+robustness,exclude_white_label_proxy_true,H03,0.295676,0.295676,5.6e-17,agree
+robustness,exclude_white_label_proxy_true n,H03,641.000000,641.000000,0.0e+00,agree
+robustness,native_only,H04,0.474840,0.474840,0.0e+00,agree
+robustness,native_only n,H04,648.000000,648.000000,0.0e+00,agree
+robustness,framework_covariate,H04,0.441975,0.441975,5.6e-17,agree
+robustness,framework_covariate n,H04,1260.000000,1260.000000,0.0e+00,agree
+robustness,exclude_obfuscation_top_quartile,H04,0.444683,0.444683,0.0e+00,agree
+robustness,exclude_obfuscation_top_quartile n,H04,945.000000,945.000000,0.0e+00,agree
+robustness,exclude_white_label_proxy_true,H04,0.365092,0.365092,0.0e+00,agree
+robustness,exclude_white_label_proxy_true n,H04,641.000000,641.000000,0.0e+00,agree
+robustness,native_only,H06,0.149290,0.149290,2.8e-17,agree
+robustness,native_only n,H06,648.000000,648.000000,0.0e+00,agree
+robustness,framework_covariate,H06,0.046702,0.046702,4.2e-17,agree
+robustness,framework_covariate n,H06,1260.000000,1260.000000,0.0e+00,agree
+robustness,exclude_obfuscation_top_quartile,H06,0.185590,0.185590,5.6e-17,agree
+robustness,exclude_obfuscation_top_quartile n,H06,945.000000,945.000000,0.0e+00,agree
+robustness,exclude_white_label_proxy_true,H06,0.143978,0.143978,1.1e-16,agree
+robustness,exclude_white_label_proxy_true n,H06,641.000000,641.000000,0.0e+00,agree
+robustness,stratified_fisher_pooled,H01,0.363181,0.363178,2.5e-06,agree
+robustness,stratified_fisher_pooled n,H01,1260.000000,1260.000000,0.0e+00,agree
+robustness,stratified_fisher_pooled,H02,-0.092889,-0.092889,0.0e+00,agree
+robustness,stratified_fisher_pooled n,H02,1260.000000,1260.000000,0.0e+00,agree
+robustness,stratified_fisher_pooled,H03,0.373155,0.373155,5.6e-17,agree
+robustness,stratified_fisher_pooled n,H03,1260.000000,1260.000000,0.0e+00,agree
+robustness,stratified_fisher_pooled,H04,0.499621,0.499621,5.6e-17,agree
+robustness,stratified_fisher_pooled n,H04,1260.000000,1260.000000,0.0e+00,agree
+robustness,stratified_fisher_pooled,H06,0.120583,0.120583,0.0e+00,agree
+robustness,stratified_fisher_pooled n,H06,1260.000000,1260.000000,0.0e+00,agree
+robustness,eligibility_sample,H01,0.297463,0.297432,3.1e-05,agree
+robustness,eligibility_sample n,H01,1259.000000,1259.000000,0.0e+00,agree
+robustness,eligibility_sample,H02,-0.208588,-0.208588,1.4e-16,agree
+robustness,eligibility_sample n,H02,1259.000000,1259.000000,0.0e+00,agree
+robustness,eligibility_sample,H03,0.358093,0.358093,1.1e-16,agree
+robustness,eligibility_sample n,H03,1259.000000,1259.000000,0.0e+00,agree
+robustness,eligibility_sample,H04,0.466459,0.466459,0.0e+00,agree
+robustness,eligibility_sample n,H04,1259.000000,1259.000000,0.0e+00,agree
+robustness,eligibility_sample,H06,0.073818,0.073818,2.8e-17,agree
+robustness,eligibility_sample n,H06,1259.000000,1259.000000,0.0e+00,agree
+robustness,M_flags_all_1260,exploratory,0.069262,0.069262,1.4e-17,agree
+robustness,M_flags_all_1260 n,exploratory,1260.000000,1260.000000,0.0e+00,agree
+robustness,M_flags_exclude_nsc_recovered_apktool,exploratory,0.071345,0.071345,1.4e-17,agree
+robustness,M_flags_exclude_nsc_recovered_apktool n,exploratory,1202.000000,1202.000000,0.0e+00,agree
+exploratory,rho_p_D_M_flags,,0.069262,0.069262,1.4e-17,agree
+exploratory,rho_p_D_A_all,,0.169562,0.169562,8.3e-17,agree
+exploratory,rho_p_D_N_all,,0.107163,0.107163,0.0e+00,agree
+bootstrap,ci99_low (BCa vs percentile),H01,0.202072,0.199358,2.7e-03,"different method, not a pass/fail check"
+bootstrap,ci99_high (BCa vs percentile),H01,0.331033,0.329207,1.8e-03,"different method, not a pass/fail check"
+bootstrap,ci95_low (BCa vs percentile),H01,0.217149,0.217365,2.2e-04,"different method, not a pass/fail check"
+bootstrap,ci95_high (BCa vs percentile),H01,0.315086,0.315166,8.0e-05,"different method, not a pass/fail check"
+bootstrap,ci99_low (BCa vs percentile),H02,-0.307693,-0.307917,2.2e-04,"different method, not a pass/fail check"
+bootstrap,ci99_high (BCa vs percentile),H02,-0.171135,-0.171798,6.6e-04,"different method, not a pass/fail check"
+bootstrap,ci95_low (BCa vs percentile),H02,-0.290719,-0.290592,1.3e-04,"different method, not a pass/fail check"
+bootstrap,ci95_high (BCa vs percentile),H02,-0.187295,-0.187403,1.1e-04,"different method, not a pass/fail check"
+bootstrap,ci99_low (BCa vs percentile),H03,0.278579,0.274171,4.4e-03,"different method, not a pass/fail check"
+bootstrap,ci99_high (BCa vs percentile),H03,0.405627,0.404090,1.5e-03,"different method, not a pass/fail check"
+bootstrap,ci95_low (BCa vs percentile),H03,0.292815,0.291923,8.9e-04,"different method, not a pass/fail check"
+bootstrap,ci95_high (BCa vs percentile),H03,0.390573,0.391677,1.1e-03,"different method, not a pass/fail check"
+bootstrap,ci99_low (BCa vs percentile),H04,0.375859,0.376298,4.4e-04,"different method, not a pass/fail check"
+bootstrap,ci99_high (BCa vs percentile),H04,0.495032,0.497218,2.2e-03,"different method, not a pass/fail check"
+bootstrap,ci95_low (BCa vs percentile),H04,0.389415,0.389597,1.8e-04,"different method, not a pass/fail check"
+bootstrap,ci95_high (BCa vs percentile),H04,0.481704,0.482471,7.7e-04,"different method, not a pass/fail check"
+bootstrap,ci99_low (BCa vs percentile),H06,-0.011103,-0.009508,1.6e-03,"different method, not a pass/fail check"
+bootstrap,ci99_high (BCa vs percentile),H06,0.132336,0.133193,8.6e-04,"different method, not a pass/fail check"
+bootstrap,ci95_low (BCa vs percentile),H06,0.006415,0.006673,2.6e-04,"different method, not a pass/fail check"
+bootstrap,ci95_high (BCa vs percentile),H06,0.115439,0.116287,8.5e-04,"different method, not a pass/fail check"
